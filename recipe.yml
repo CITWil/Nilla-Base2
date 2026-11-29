@@ -97,6 +97,7 @@ stages:
         - nautilus-kdeconnect
         - nautilus-nextcloud
         - kdeconnect
+        - uxplay
   
   #
   
