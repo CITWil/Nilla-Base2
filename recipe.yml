@@ -111,6 +111,9 @@ stages:
       - dev.zed.Zed-Preview
       - org.chromium.Chromium
       - app.grayjay.Grayjay
+      - com.github.zocker_160.SyncThingy
+      - org.mixxx.mixxx
+      
       remove: []
 
   - name: example-packages # Sample module using the built-in Apt module to install packages
